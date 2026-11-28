@@ -912,7 +912,11 @@
     "pexels:36805950",
     "pexels:32484631",
     "https://www.tiktok.com/@andrewanimated0/video/7559242605356223775",
-    "pexels:6282323"
+    "pexels:6282323",
+    "pexels:7914868",
+    "pexels:7046910",
+    "pexels:5473803",
+    "https://www.facebook.com/tntsports/videos/michael-morales-shows-his-gta-6-set-up/3417845158422101"
   ],
   "images": [
     "https://gamesbeat.com/wp-content/uploads/2026/08/Hitman-768x432.jpg",
@@ -1053,7 +1057,8 @@
     "https://thefutureoftheforce.com/wp-content/uploads/2026/11/Apple_TV_Timberlake_Key_Art-1024x576.png",
     "https://www.billboard.com/wp-content/uploads/2026/04/harry-styles-live-from-funkhaus-screenshot-1800-billboard.jpg",
     "https://preview.redd.it/leaked-silksong-dlc-boss-fight-absolute-peak-v0-qmrg0tx151qf1.jpeg",
-    "https://static.vecteezy.com/system/resources/thumbnails/079/823/706/large/subscribe-button-transparent-animation-hd-mov-prores-4444-alpha-channel-overlay-neon-click-effect-for-youtube-gaming-and-social-media-content-free-video.jpg"
+    "https://static.vecteezy.com/system/resources/thumbnails/079/823/706/large/subscribe-button-transparent-animation-hd-mov-prores-4444-alpha-channel-overlay-neon-click-effect-for-youtube-gaming-and-social-media-content-free-video.jpg",
+    "pexels-image:13947197"
   ],
   "video_hashes": [],
   "image_hashes": [],
@@ -1811,7 +1816,11 @@
     "0b16345a4b200002,00000044a4d0c0a0,0000000004040040,0000000000000808",
     "e06258a2f8180010,c0c43102b0300010,c0c412c4f0300000,e0c419e8f0301800",
     "00000012053a7a0d,0000304a25b67609,0000304824b2700c,3048b432681c2304",
-    "0000008000008000,23110d0200000000,30880834d2c926c0,0000000000000000"
+    "0000008000008000,23110d0200000000,30880834d2c926c0,0000000000000000",
+    "ccd1c5ccf0b0b6a6,636cccbbb8fc6688,21ecee5db8b8594a,a494846c4d522d6d",
+    "e5f2b0f16cf8bc3d,0d646030f999787c,9084989e9c9d7cfc,13240c0c9e3cecdc",
+    "623858c884a10460,647098c80ca10440,44509998290224c0,6008c88ca0826c61",
+    "016766a71f8e9507,77cd5b42c72c9292,039d3278f0410850,5aebfafce378e0c0"
   ],
   "image_perceptual_hashes": [
     "99b36b293cc1a73a",
@@ -1877,6 +1886,10 @@
     "8f3b3b9f1b33cfdb",
     "b3e8f864f8598687",
     "66d978b0b2ae1962",
-    "008000d494004000"
+    "008000d494004000",
+    "98c7b3df6c5656a8"
+  ],
+  "videos_hashes": [
+    "16607a19fdf5a55c4999bf5ceca63daca8a173cb6a6f6d3985f118836e1e62eb"
   ]
 }
