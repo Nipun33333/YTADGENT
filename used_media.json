@@ -963,7 +963,9 @@
     "https://www.facebook.com/americanfootballmusic/videos/for-sure-x-ethel-cain-out-now-official-music-video-shot-edited-by-hayden-anhedon/862852268810347",
     "https://www.tiktok.com/@elsguardian/video/7684017780861046029",
     "https://www.tiktok.com/@angelic_notions/video/7631626360053763341",
-    "pexels:10570821"
+    "pexels:10570821",
+    "https://www.facebook.com/EntertainmentTonight/videos/voltron-official-teaser-trailer-henry-cavill-x-prime-video-2027/1167205102667842",
+    "https://www.facebook.com/richard.gaufo/videos/the-live-action-voltron-movie-releases-globally-on-prime-video-on-may-5-2027-ski/29440206198970696"
   ],
   "images": [
     "https://gamesbeat.com/wp-content/uploads/2026/08/Hitman-768x432.jpg",
@@ -1108,7 +1110,10 @@
     "pexels-image:13947197",
     "https://sm.ign.com/ign_fr/video/s/subnautica/subnautica-2-official-early-access-gameplay-trailer_rgyg.jpg",
     "pexels-image:13577213",
-    "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/ryan-gosling-as-kade-auberon-flying-in-star-wars-starfighter.jpg"
+    "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/ryan-gosling-as-kade-auberon-flying-in-star-wars-starfighter.jpg",
+    "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/voltron-official-teaser-trailer-_-prime-video-1-43-screenshot-1.jpg",
+    "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Voltron-Live-Action-Movie-2027-Prime-Video.jpg",
+    "https://www.engadget.com/img/gallery/heres-the-first-trailer-for-the-live-action-voltron-movie-coming-to-prime-video-may-5/l-intro-1796148052.jpg"
   ],
   "video_hashes": [],
   "image_hashes": [],
@@ -1914,7 +1919,9 @@
     "5c4ccc9424d4ccd9,8dcd89336b228e4c,cb2b23f093672c89,e3e2e6c880026e5a",
     "1819192c2627f8bc,eb787ce4e6f6f6ff,74b3e363d3e341c2,f4b1b0a6b3e2dc61",
     "66a089373333133b,1cd8402410901b3d,020307080c0d2f3c,66eee7c94dcc8c1c",
-    "f9b7084ccd5a1949,f9b60848cc5a4a49,fa36485818120959,fab7085898923058"
+    "f9b7084ccd5a1949,f9b60848cc5a4a49,fa36485818120959,fab7085898923058",
+    "30f0f0e8ccd02020,27960f8f82c0c806,18080406262e3b31,4b4d4d0f0f4d4d29",
+    "849238242c892300,1342c8d8c984e440,44b2b3b2969ccc32,e80191d34b6e260d"
   ],
   "image_perceptual_hashes": [
     "99b36b293cc1a73a",
@@ -1984,9 +1991,12 @@
     "98c7b3df6c5656a8",
     "3c79f2e8ce96e9f0",
     "0326310998c9cb0b",
-    "e49636391d3121cc"
+    "e49636391d3121cc",
+    "611e86e4c4c04232",
+    "cc870c4e96929139",
+    "0f0727c6c380c071"
   ],
-  "videos_hashes": [
-    "3b9bd10d96bce97b69c8e8857f4f1d61d4abbf9e1ff08afed5934bfd9a511477"
+  "images_hashes": [
+    "49685c24d633620bc20c8c174d08223abbb3693e54d847de56f03c70c6319b7a"
   ]
 }
