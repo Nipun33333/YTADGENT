@@ -1032,7 +1032,12 @@
     "pexels:7649287",
     "pexels:4076743",
     "pexels:39593392",
-    "pexels:14938064"
+    "pexels:14938064",
+    "https://www.facebook.com/audacyapp/videos/harry-potter-tv-series-coming-to-hbo-max/216832114368676",
+    "pexels:8116024",
+    "pexels:7977683",
+    "https://www.facebook.com/100068654617516/videos/our-first-look-at-hogwarts-in-the-harry-potter-tv-series-hbo-just-gave-us-our-fi/1538369251452383",
+    "pexels:39500269"
   ],
   "images": [
     "https://gamesbeat.com/wp-content/uploads/2026/08/Hitman-768x432.jpg",
@@ -1186,7 +1191,8 @@
     "https://thumbs.dreamstime.com/z/cartoon-mouse-sailing-leaf-boat-down-winding-river-sunset-image-mountains-trees-small-house-background-386947651.jpg",
     "https://a.storyblok.com/f/178900/1280x720/d07c8f117d/godzilla_x_kong_supernova_teaser_header.jpg/m/1200x0/filters:quality(95)format(webp)",
     "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/kong-godzilla-supernova.jpg",
-    "https://wikizilla-images.s3.us-east-va.perf.cloud.ovh.us/d/df/Godzilla_x_Kong_Supernova_first_poster.jpeg"
+    "https://wikizilla-images.s3.us-east-va.perf.cloud.ovh.us/d/df/Godzilla_x_Kong_Supernova_first_poster.jpeg",
+    "https://preview.redd.it/harry-potter-and-the-philosophers-stone-official-final-v0-g94p5sfr6d6i1.png"
   ],
   "video_hashes": [],
   "image_hashes": [],
@@ -2061,7 +2067,12 @@
     "3ef2d9fc3631323a,3c76d9fc66363132,3efad9fc36313232,3ef299fc26b13632",
     "64e3f9fe3e366f3c,72f1f8fe3e3e7f3c,72e1f9fe3e367f3c,e4e3f1fe3c366a3c",
     "faf8f0f8c0c09818,cc6c8898989879b8,34d2da9494a4b2d3,8cd978c8e0f48641",
-    "01000042f0bc7ca1,00000042e4bc7c21,40001042e4bc7ca1,01002842e4bc7c60"
+    "01000042f0bc7ca1,00000042e4bc7c21,40001042e4bc7ca1,01002842e4bc7c60",
+    "76636f4c0d0d191c,2d6face4e8e4e070,709290901608787c,cfcd4f0a4e4ff1c1",
+    "e1d8ce3161627c05,c292de0f43ce785d,a190da27496b7c5d,c1c9ca2469637c2c",
+    "74793a323a96cc69,74791e123296c979,647956523296c979,62f9565272968979",
+    "0680998662e3b950,d0496b0bb3cf7d11,369ee9cd22b3b110,9733f9cfb3b1b138",
+    "78e1f6c1cd2f3114,38f13fc5c62f1154,38d137c4ce2f9014,38c339c9ce6f3315"
   ],
   "image_perceptual_hashes": [
     "99b36b293cc1a73a",
@@ -2140,9 +2151,10 @@
     "f0f0ec32941cb621",
     "788e071df0f0f318",
     "3e63861d3e24643c",
-    "184f8b19de7cf9f0"
+    "184f8b19de7cf9f0",
+    "018727e7b591b121"
   ],
-  "images_hashes": [
-    "4446e3ed242b80f34f7fb46bf7f8c1b24d4cc839d3fe74ac69f8f5c1e6a6fc18"
+  "videos_hashes": [
+    "8c62813f857e4d3e9d330a873ecd5f3903efec1ef528d63d334cc91d69a82c8d"
   ]
 }
