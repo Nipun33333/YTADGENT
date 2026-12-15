@@ -1070,7 +1070,11 @@
     "pexels:4492723",
     "https://www.facebook.com/61590711953098/videos/astartes-ii-officially-arrives-on-december-18-2026-at-7-pm-gmt-exclusively-on-wa/3886657458155307",
     "https://www.facebook.com/WarhammerOfficial/videos/new-warhammer-animations-trailer-just-dropped/844173074670651",
-    "pexels:3139869"
+    "pexels:3139869",
+    "pexels:7299417",
+    "pexels:41474068",
+    "pexels:34583326",
+    "pexels:5846315"
   ],
   "images": [
     "https://gamesbeat.com/wp-content/uploads/2026/08/Hitman-768x432.jpg",
@@ -2138,7 +2142,11 @@
     "0000001010101010,0000001010101010,0000001010101010,0000001010101000",
     "03f0cc1cb4988801,33f0f0d644606100,33f06c0e444c0e00,03f0d85dd9b22b50",
     "2cf8f2b6b6f0f5b0,49f0f0f0e8c8e8b9,a009cab63f3f2503,b7b7b79f9494dc4c",
-    "4383000020210f75,c305000000011e73,0000000001000870,0000000002001464"
+    "4383000020210f75,c305000000011e73,0000000001000870,0000000002001464",
+    "fffffffcfcf8e0ca,d3c1e0e5fec28f8c,cfc7cee6f9f2f4f0,c2f1f0818148c8e6",
+    "bcc6640d6707c506,3c86660d84121347,3e8666240d669243,7e86c7660a0f871b",
+    "36e0c133c6908480,24e08163a6a0a480,64c001e10e402000,e4c001e206416010",
+    "801044b2f1ec9040,80104cb2f0c8b040,80304cb2f2c8b040,801044b2f1cc9040"
   ],
   "image_perceptual_hashes": [
     "99b36b293cc1a73a",
@@ -2220,5 +2228,8 @@
     "184f8b19de7cf9f0",
     "018727e7b591b121",
     "1bfbe3e2d8e9e21f"
+  ],
+  "videos_hashes": [
+    "37e7a67ba93c2195d52b48c49d39666df088e4aa08a40f8f2f9336b213d0ceba"
   ]
 }
