@@ -1140,7 +1140,14 @@
     "pexels:20231491",
     "pexels:17512949",
     "pexels:35782095",
-    "pexels:8888814"
+    "pexels:8888814",
+    "pexels:12896413",
+    "pexels:12898223",
+    "pexels:27733954",
+    "pexels:5377694",
+    "pexels:5377775",
+    "pexels:13855966",
+    "pexels:12788778"
   ],
   "images": [
     "https://gamesbeat.com/wp-content/uploads/2026/08/Hitman-768x432.jpg",
@@ -2279,7 +2286,14 @@
     "401838381c863008,c01878381c86700c,0686434022110804,9810104020100004",
     "c1393230e2833fff,81f92c80e2033fff,1dc1e82ccb0d3ffe,1cc8692449859f7f",
     "f8f8cc8e360e0696,fcf2f3c38583c9cb,f8b8981c66be3e26,f0cccc8f13579696",
-    "e3a318d78106e4e4,b0290bc7ba3ecfce,ec715313cc3a1b63,c46e2fd938131391"
+    "e3a318d78106e4e4,b0290bc7ba3ecfce,ec715313cc3a1b63,c46e2fd938131391",
+    "b6fc67231b47a82e,16fe67631bd7a8ae,1ebe67633b47a96e,b6f6e7231b87a82e",
+    "8ec3cb4be3f26617,86c1c961237b6a0f,c6c1c96163fb6a0f,c6c1c961e3fa6a0f",
+    "0001600c62700c20,0000100000000000,0000100000000000,022ce6e160701b20",
+    "1ecc70e1783b87b6,0ece708beb639ffe,2e8ee01b6a680fbe,0ecc703b6b398fbe",
+    "32f0eca5fb7887eb,f2f0eca7fb38c7db,f2f0eca7fb7887eb,f2f0ece7fb38c7db",
+    "bf8c0bfb9f9ec7cb,9f8c0fb99b8fc7cb,b78d0fe99b9ec7cb,b78d0ee99b9ec74b",
+    "63334c1c1c1c3236,63334c1c18383034,c7734c5c58687434,c3e36cc8cccfd2d4"
   ],
   "image_perceptual_hashes": [
     "99b36b293cc1a73a",
@@ -2364,6 +2378,6 @@
     "f2f7f7f6f677efff"
   ],
   "videos_hashes": [
-    "e80f42fcc360a5751b72091dbfcc14e8fdd3573cba60d8cbbe2d474751a3a38a"
+    "9c83d27a27305d639813c2ff74bf2768605ae944dc6b2fdbe906d9cc09338269"
   ]
 }
